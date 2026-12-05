@@ -76,6 +76,20 @@ This is a pilot, and the website says what is not done as plainly as what is. In
 
 The full table is on the [website](https://zyvorai.github.io/zyvor-pharma-site/#honest).
 
+## Install and uninstall the Mac app
+
+Apple silicon only. Download `Zyvora-Pharmacy-<version>.dmg` from the [latest release](https://github.com/zyvorai/zyvor-pharma-site/releases/latest), open it and drag **Zyvora Pharmacy** to Applications. The app is Developer ID signed and notarized by Apple.
+
+A new install of the pilot desktop app starts with fictional demo data, so use it for evaluation only.
+
+To uninstall, quit the app and delete it from Applications. Your shop data stays on the Mac. **Make and copy out a backup first if you want to keep it**, then delete:
+
+- `~/Library/Application Support/dev.zyvor.zyvora/` (the database, settings and any licence key)
+- `~/Library/WebKit/dev.zyvor.zyvora/` and `~/Library/Caches/dev.zyvor.zyvora/`
+- the Keychain items of service `dev.zyvor.pharmacy`, if you set a backup passphrase
+
+Backup files (`.zybk`) you saved elsewhere are not touched.
+
 ## Contact
 
 Sales and pilots: <sales@zyvor.dev> · Security questions: <security@zyvor.dev> · or open an issue on this repository.
