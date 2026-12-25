@@ -95,3 +95,9 @@ Backup files (`.zybk`) you saved elsewhere are not touched.
 Sales and pilots: <sales@zyvor.dev> · Security questions: <security@zyvor.dev> · or open an issue on this repository.
 
 © Zyvor AI Labs. The demo is provided for evaluation only.
+
+## License
+
+Source-available under the [Zyvor Production Licence v2.0](LICENSE) (SPDX `LicenseRef-Zyvor-Production-2.0`). Copyright © 2026 Zyvor AI Labs Private Limited.
+
+**Free, with no order** ([Pharma Site Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes, production included. Other use needs a paid Order.
