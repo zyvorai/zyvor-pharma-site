@@ -61,6 +61,18 @@ More screens, in light and dark, are on the [website](https://zyvorai.github.io/
 45 database migrations, each tested on SQLite and PostgreSQL, and more than 4,500 automated tests, including the real desktop app and
 accessibility scans (WCAG 2.1 AA) in light and dark.
 
+## Two ways to run it
+
+```mermaid
+flowchart LR
+  subgraph Desktop
+    T["Tauri app (Mac)"] --> S[(SQLite)]
+  end
+  subgraph Web
+    B[Browser] --> N[nginx web tier] --> F[Fastify API] --> P[(PostgreSQL)]
+  end
+```
+
 ## Honest limits
 
 This is a pilot, and the website says what is not done as plainly as what is. In short:
