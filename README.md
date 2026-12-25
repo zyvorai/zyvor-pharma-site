@@ -71,7 +71,7 @@ This is a pilot, and the website says what is not done as plainly as what is. In
 - Scanners, the camera and thermal printers are tested with simulated input; **no real printer or scanner** has been tried.
 - No bundled clinical database; the shop enters its own interaction rules. Marg/Busy/Tally CSV remapping and Busy/Tally exports are built; proprietary binary exports are not.
 - Click-to-SMS drafts sit beside WhatsApp; auto-send is off unless the server sets a messaging provider. Per-store price lists, customer Rx upload links, storefront orders, delivery slots, loyalty tiers and ABHA fields are in the product.
-- The desktop app is Mac only (Apple silicon, notarized DMG). There is no Windows or Linux build. Pricing: Single Store INR 9,999 per store per year, about US$101 excl. tax outside India (up to 3 tills; extra till INR 1,499, about US$15); Multi-Store INR 7,999 per store per year, about US$81 (min 3 stores, INR 23,997, about US$242). Prices: INR incl. 18% GST in India; US dollars excl. tax elsewhere (VAT, GST or sales tax added where applicable). Pay online by UPI, card or netbanking; international cards work (charged in rupees). Orders of USD 5,000 or more and quotes are invoiced in USD through Skydo. Custom pricing: sales@zyvor.dev. [Buy](https://zyvor.dev/buy#zyvora-pharmacy). Licence: a free 30-day trial key from sales@zyvor.dev, then a licence key; soft, nothing is ever switched off.
+- The desktop app is Mac only (Apple silicon, notarized DMG). There is no Windows or Linux build.
 - One PostgreSQL database and no high availability. Not a hosted service.
 
 The full table is on the [website](https://zyvorai.github.io/zyvor-pharma-site/#honest).
@@ -96,8 +96,12 @@ Sales and pilots: <sales@zyvor.dev> · Security questions: <security@zyvor.dev> 
 
 © Zyvor AI Labs. The demo is provided for evaluation only.
 
-## License
+## Licence
 
-Source-available under the [Zyvor Production Licence v2.0](LICENSE) (SPDX `LicenseRef-Zyvor-Production-2.0`). Copyright © 2026 Zyvor AI Labs Private Limited.
+**Free** on up to 3 nodes for your own use, production included.\
+**Free to evaluate** for 60 days on any number of nodes (not for production).\
+**Anything else** needs a paid order: [pricing](https://zyvor.dev/pricing) · sales@zyvor.dev
 
-**Free, with no order** ([Pharma Site Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes, production included. Other use needs a paid Order.
+Source-available under the [Zyvor Production Licence v2.0](LICENSE) with the
+[Free Use Addendum](FREE-USE-ADDENDUM.md). Those files are the terms; this is a summary.
+Earlier releases keep the licence they shipped with.
