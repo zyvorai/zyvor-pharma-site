@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/og.png" alt="Zyvora Pharmacy: the pharmacy counter, done right" width="720"></p>
+<p align="center"><img src="docs/assets/hero.svg" width="100%" alt="Zyvora Pharmacy: the pharmacy counter, done right"></p>
 
 # Zyvora Pharmacy
 
