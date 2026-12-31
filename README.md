@@ -53,6 +53,15 @@ More screens, in light and dark, are on the [website](https://zyvorai.github.io/
 | **Many stores** | Transfers, store switcher, per-store bill details and standing discount, per-store price lists, catalogue lock policy, chain-wide reorder, storefront orders, delivery slots |
 | **Security and operations** | Roles, two-step sign-in, optional single sign-on, audit log, encrypted backups with a restore check and off-site copies, metrics and alert rules |
 
+## Coming in the next version of the Mac app
+
+Not in the 0.2.0 download or in the version waiting for Mac App Store review.
+
+- **Stock views with counts**: all batches, expired, under 30 days, 30 to 90 days, low stock, on hold and pinned, one tap each.
+- **Pinned products** stay at the top of the Stock screen.
+- **Shortcuts** from the Overview and the command palette straight to the stock that needs attention.
+- **A new app icon.**
+
 ## Where it runs
 
 | | |
