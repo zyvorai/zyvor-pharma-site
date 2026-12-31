@@ -15,6 +15,8 @@ patient or business data into it. The source code is private; this repository ho
 
 `Release 0.2.0 pilot` · `pharmacy` · `India` · `GST` · `UPI` · `Schedule H1` · `batch and expiry` · `desktop and web`
 
+> **Mac App Store:** *Zyvora Pharmacy* has been submitted to Apple and is awaiting review, so it is not available there yet. The store edition has its own [privacy policy](https://zyvorai.github.io/zyvor-pharma-site/privacy-mac.html).
+
 ## See it
 
 | The counter | UPI QR for the exact amount | Insights |
